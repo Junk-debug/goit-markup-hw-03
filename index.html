@@ -19,7 +19,7 @@
           ><span class="logo-accent">Web</span>Studio</a
         >
         <nav>
-          <ul class="plain-list">
+          <ul class="plain-list navigation-list">
             <li><a class="navigation-anchor" href="#features">Features</a></li>
             <li><a class="navigation-anchor" href="#team">Team</a></li>
             <li>
@@ -28,7 +28,7 @@
           </ul>
         </nav>
         <address class="contacts">
-          <ul class="plain-list">
+          <ul class="plain-list contacts-list">
             <li>
               <a class="contacts-anchor" href="mailto:info@devstudio.com"
                 >info@devstudio.com</a
@@ -55,29 +55,29 @@
       <section class="section features" id="features">
         <div class="container">
           <h2 class="sr-only">Our Features</h2>
-          <ul class="plain-list">
-            <li>
+          <ul class="plain-list features-list">
+            <li class="features-item">
               <h3 class="item-heading">Strategy</h3>
               <p>
                 Our goal is to identify the business problem to walk away with
                 the perfect and creative solution.
               </p>
             </li>
-            <li>
+            <li class="features-item">
               <h3 class="item-heading">Punctuality</h3>
               <p>
                 Bring the key message to the brand's audience for the best price
                 within the shortest possible time.
               </p>
             </li>
-            <li>
+            <li class="features-item">
               <h3 class="item-heading">Diligence</h3>
               <p>
                 Research and confirm brands with the strongest digital growth
                 opportunities and minimize risk.
               </p>
             </li>
-            <li>
+            <li class="features-item">
               <h3 class="item-heading">Technologies</h3>
               <p>
                 Design practice focused on digital experiences. We bring forth a
@@ -91,46 +91,58 @@
       <section class="section team" id="team">
         <div class="container">
           <h2 class="block-heading">Our Team</h2>
-          <ul class="plain-list">
+          <ul class="plain-list team-list">
             <li class="team-member">
               <img
+                class="card-image"
                 src="./images/team-1.jpg"
                 alt="Smiling bearded man in a light blue shirt"
                 width="264"
                 height="260"
               />
-              <h3 class="item-heading">Mark Guerrero</h3>
-              <p>Product Designer</p>
+              <div class="team-member-content">
+                <h3 class="item-heading">Mark Guerrero</h3>
+                <p>Product Designer</p>
+              </div>
             </li>
             <li class="team-member">
               <img
+                class="card-image"
                 src="./images/team-2.jpg"
                 alt="Laughing man in a blue shirt looking to the side"
                 width="264"
                 height="260"
               />
-              <h3 class="item-heading">Tom Ford</h3>
-              <p>Frontend Developer</p>
+              <div class="team-member-content">
+                <h3 class="item-heading">Tom Ford</h3>
+                <p>Frontend Developer</p>
+              </div>
             </li>
             <li class="team-member">
               <img
+                class="card-image"
                 src="./images/team-3.jpg"
                 alt="Woman with long dark hair in a pink sweater"
                 width="264"
                 height="260"
               />
-              <h3 class="item-heading">Camila Garcia</h3>
-              <p>Marketing</p>
+              <div class="team-member-content">
+                <h3 class="item-heading">Camila Garcia</h3>
+                <p>Marketing</p>
+              </div>
             </li>
             <li class="team-member">
               <img
+                class="card-image"
                 src="./images/team-4.jpg"
                 alt="Smiling man with dark curly hair in a gray T-shirt"
                 width="264"
                 height="260"
               />
-              <h3 class="item-heading">Daniel Wilson</h3>
-              <p>UI Designer</p>
+              <div class="team-member-content">
+                <h3 class="item-heading">Daniel Wilson</h3>
+                <p>UI Designer</p>
+              </div>
             </li>
           </ul>
         </div>
@@ -139,66 +151,84 @@
       <section class="section" id="portfolio">
         <div class="container">
           <h2 class="block-heading">Our Portfolio</h2>
-          <ul class="plain-list">
+          <ul class="plain-list portfolio-list">
             <li class="project">
               <img
+                class="card-image"
                 src="./images/portfolio-1.jpg"
                 alt="Purple banking app screens with login, cards and transactions"
                 width="360"
                 height="300"
               />
-              <h3 class="item-heading">Banking App</h3>
-              <p>App</p>
+              <div class="project-content">
+                <h3 class="item-heading">Banking App</h3>
+                <p>App</p>
+              </div>
             </li>
             <li class="project">
               <img
+                class="card-image"
                 src="./images/portfolio-2.jpg"
                 alt="Hand holding a phone with a QR code next to a payment terminal"
                 width="360"
                 height="300"
               />
-              <h3 class="item-heading">Cashless Payment</h3>
-              <p>Marketing</p>
+              <div class="project-content">
+                <h3 class="item-heading">Cashless Payment</h3>
+                <p>Marketing</p>
+              </div>
             </li>
             <li class="project">
               <img
+                class="card-image"
                 src="./images/portfolio-3.jpg"
                 alt="Laptop and phone showing a red and blue gradient page"
                 width="360"
                 height="300"
               />
-              <h3 class="item-heading">Meditation App</h3>
-              <p>App</p>
+              <div class="project-content">
+                <h3 class="item-heading">Meditation App</h3>
+                <p>App</p>
+              </div>
             </li>
             <li class="project">
               <img
+                class="card-image"
                 src="./images/portfolio-4.jpg"
                 alt="Driver in gloves at the steering wheel with a phone on the dashboard"
                 width="360"
                 height="300"
               />
-              <h3 class="item-heading">Taxi Service</h3>
-              <p>Marketing</p>
+              <div class="project-content">
+                <h3 class="item-heading">Taxi Service</h3>
+                <p>Marketing</p>
+              </div>
             </li>
             <li class="project">
               <img
+                class="card-image"
                 src="./images/portfolio-5.jpg"
                 alt="Phone with a night landscape wallpaper and four similar illustrations"
                 width="360"
                 height="300"
               />
-              <h3 class="item-heading">Screen Illustrations</h3>
-              <p>Design</p>
+              <div class="project-content">
+                <h3 class="item-heading">Screen Illustrations</h3>
+                <p>Design</p>
+              </div>
             </li>
             <li class="project">
               <img
+                class="card-image"
                 src="./images/portfolio-6.jpg"
                 alt="Smiling woman in an orange sweater with earphones and a phone"
                 width="360"
                 height="300"
               />
-              <h3 class="item-heading">Online Courses</h3>
-              <p>Marketing</p>
+              <div class="project-content">
+                <h3 class="item-heading">Online Courses</h3>
+                <p>Marketing</p>
+              </div>
             </li>
           </ul>
         </div>
@@ -210,7 +240,7 @@
         <a class="logo bottom-bar-logo" href="./index.html"
           ><span class="logo-accent">Web</span>Studio</a
         >
-        <p>
+        <p class="bottom-bar-text">
           Increase the flow of customers and sales for your business with
           digital marketing &amp; growth solutions.
         </p>
