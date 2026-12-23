@@ -1,6 +1,6 @@
 # goit-markup-hw-03
 
-WebStudio landing page: semantic HTML markup with fonts, colors and text styles.
+WebStudio landing page: semantic HTML markup with fonts, colors, text styles and desktop layout (box model and flexbox).
 
 Live page: https://junk-debug.github.io/goit-markup-hw-03/
 
@@ -8,6 +8,6 @@ Live page: https://junk-debug.github.io/goit-markup-hw-03/
 
 - `index.html`: page markup (header, Hero, Features, Team, Portfolio, footer)
 - `css/main.css`: only imports the other style files
-- `css/common.css`: modern-normalize, base and shared styles
+- `css/common.css`: modern-normalize, base and shared styles, `.container`, `.section`, `.sr-only`
 - `css/header.css`, `hero.css`, `features.css`, `team.css`, `portfolio.css`, `footer.css`: styles of the page blocks
 - `images/`: team and portfolio photos exported from the design
