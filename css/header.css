@@ -1,0 +1,32 @@
+.top-bar {
+  background-color: #fff;
+}
+
+.top-bar-logo {
+  color: #2e2f42;
+}
+
+.navigation-anchor {
+  font-weight: 500;
+  text-decoration: none;
+  color: #2e2f42;
+}
+
+.navigation-anchor:hover,
+.navigation-anchor:focus {
+  color: #404bbf;
+}
+
+.contacts {
+  font-style: normal;
+}
+
+.contacts-anchor {
+  text-decoration: none;
+  color: #434455;
+}
+
+.contacts-anchor:hover,
+.contacts-anchor:focus {
+  color: #404bbf;
+}
